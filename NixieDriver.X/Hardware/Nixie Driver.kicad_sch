@@ -1615,6 +1615,10 @@
 		(uuid "bc36f3b9-9a15-4c54-aeaa-49fc72ae7619")
 	)
 	(no_connect
+		(at 99.06 88.9)
+		(uuid "340d8982-1880-4307-bb4f-653d1f0bab28")
+	)
+	(no_connect
 		(at 99.06 101.6)
 		(uuid "a491f339-4885-489d-939b-42bca2f90279")
 	)
@@ -1937,16 +1941,6 @@
 			(justify left)
 		)
 		(uuid "8b8b7411-d8f6-4219-9767-9f28efd996cd")
-	)
-	(label "Driver_5"
-		(at 92.71 101.6 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right)
-		)
-		(uuid "91ff2797-04ce-4e27-8705-3ebf1e9c504a")
 	)
 	(label "Driver_4"
 		(at 99.06 86.36 180)
