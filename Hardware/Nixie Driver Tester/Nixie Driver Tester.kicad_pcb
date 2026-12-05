@@ -961,115 +961,6 @@
 			)
 		)
 	)
-	(footprint "MountingHole:MountingHole_3.2mm_M3"
-		(layer "F.Cu")
-		(uuid "28a1b991-26e0-48b3-893a-85868ec87c95")
-		(at 137.414 133.096)
-		(descr "Mounting Hole 3.2mm, no annular, M3")
-		(tags "mounting hole 3.2mm no annular m3")
-		(property "Reference" "H1"
-			(at 0 -4.2 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3500d8a8-d84d-469c-bb44-5985181fd4a9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 0 4.2 0)
-			(layer "F.Fab")
-			(uuid "216a23a2-6632-4404-9b50-0d938239e639")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2557ddfb-b13c-4d3e-9dc7-834149c46709")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "00a5b969-7b87-4a35-a222-e1531ad99864")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "MountingHole*")
-		(path "/b6861191-f1d6-4f1f-ad36-ec2ceaeb2246")
-		(sheetname "/")
-		(sheetfile "Nixie Driver Tester.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
-		(attr exclude_from_bom)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 3.2 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(fill no)
-			(layer "Cmts.User")
-			(uuid "b45507cb-1423-446c-a0b9-62b2dab91288")
-		)
-		(fp_circle
-			(center 0 0)
-			(end 3.45 0)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "4d4b8b3c-4ff9-49ed-b279-c19ca50cf4cf")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "694ba5dd-510c-46ba-b51d-8b6cc83eae71")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "" np_thru_hole circle
-			(at 0 0)
-			(size 3.2 3.2)
-			(drill 3.2)
-			(layers "*.Cu" "*.Mask")
-			(uuid "fce15887-462a-4041-9cfd-5c5d0285a89c")
-		)
-		(embedded_fonts no)
-	)
 	(footprint "Package_SO:PowerPAK_SO-8_Single"
 		(layer "F.Cu")
 		(uuid "2dc79ac4-cb05-4058-bb32-a393a923e62e")
@@ -3311,115 +3202,6 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
-	(footprint "MountingHole:MountingHole_3.2mm_M3"
-		(layer "F.Cu")
-		(uuid "7198b46e-58c3-4885-b122-ce3090a6a7ea")
-		(at 173.99 131.826)
-		(descr "Mounting Hole 3.2mm, no annular, M3")
-		(tags "mounting hole 3.2mm no annular m3")
-		(property "Reference" "H2"
-			(at 0 -4.2 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "1af1543f-a03b-434f-8468-dab589d68eba")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 0 4.2 0)
-			(layer "F.Fab")
-			(uuid "e033d2bc-0b05-46f6-9cbc-be9b8c47e07c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fe5c0388-9d41-4c90-830b-d0e01b2446ef")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a9837b78-7515-45c6-9a5f-a472f3214421")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "MountingHole*")
-		(path "/ff907794-63fb-4efa-aa5c-8188e4d0ba53")
-		(sheetname "/")
-		(sheetfile "Nixie Driver Tester.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
-		(attr exclude_from_bom)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 3.2 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(fill no)
-			(layer "Cmts.User")
-			(uuid "5d39ca1d-4ddf-4651-94f5-dfb488264d23")
-		)
-		(fp_circle
-			(center 0 0)
-			(end 3.45 0)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "9e245716-c1d8-4d52-8ca3-f3aa59b97090")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "d0e41982-750e-4a8d-946c-bbe43f0e38bb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "" np_thru_hole circle
-			(at 0 0)
-			(size 3.2 3.2)
-			(drill 3.2)
-			(layers "*.Cu" "*.Mask")
-			(uuid "a285d463-177b-4e4a-8269-5f705ba78752")
-		)
-		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -14159,10 +13941,7 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 139.384127 85.462957) (xy 139.388508 85.470767) (xy 139.388526 85.470931) (xy 139.455002 86.10478)
-				(xy 139.455002 86.10722) (xy 139.388526 86.741068) (xy 139.384255 86.748939) (xy 139.37567 86.751484)
-				(xy 139.375506 86.751466) (xy 138.164446 86.607228) (xy 138.156636 86.602847) (xy 138.15413 86.59561)
-				(xy 138.15413 85.616389) (xy 138.157557 85.608116) (xy 138.164445 85.604771) (xy 139.375506 85.460533)
+				(xy 138.15413 85.606) (xy 138.15413 86.606) (xy 139.387289 86.75287) (xy 139.45513 86.106) (xy 139.387289 85.45913)
 			)
 		)
 	)
@@ -14230,10 +14009,7 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 136.860752 85.487797) (xy 136.86544 85.49407) (xy 137.054056 86.102536) (xy 137.054056 86.109464)
-				(xy 136.86544 86.717929) (xy 136.859718 86.724817) (xy 136.851967 86.725937) (xy 135.763532 86.507883)
-				(xy 135.756093 86.502898) (xy 135.75413 86.496411) (xy 135.75413 85.715588) (xy 135.757557 85.707315)
-				(xy 135.76353 85.704116) (xy 136.851967 85.486062)
+				(xy 135.75413 85.706) (xy 135.75413 86.506) (xy 136.862315 86.728011) (xy 137.05513 86.106) (xy 136.862315 85.483989)
 			)
 		)
 	)
@@ -14262,10 +14038,7 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 137.126466 85.46053) (xy 138.337554 85.604771) (xy 138.345364 85.609152) (xy 138.34787 85.616389)
-				(xy 138.34787 86.59561) (xy 138.344443 86.603883) (xy 138.337554 86.607228) (xy 137.126493 86.751466)
-				(xy 137.117872 86.749042) (xy 137.113491 86.741232) (xy 137.113473 86.741068) (xy 137.046997 86.10721)
-				(xy 137.046997 86.104789) (xy 137.113473 85.47093) (xy 137.117744 85.46306) (xy 137.126329 85.460515)
+				(xy 138.34787 86.606) (xy 138.34787 85.606) (xy 137.114711 85.45913) (xy 137.04687 86.106) (xy 137.114711 86.75287)
 			)
 		)
 	)
