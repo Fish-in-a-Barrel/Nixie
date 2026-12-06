@@ -735,7 +735,7 @@
         "uuid": "c2082ee6-4c2e-4b3c-b2d7-410eae192cfe"
       }
     ],
-    "used_designators": "#PWR1-29,#PWR34,3.3V1,BTN1,C1-6,C10-11,D1-3,GND1,H1-2,J1-4,L1-2,MON1,N1,PWM1,Q1-3,R1-9,S1,SCL1,SDA1,SW1,TP1-9,U1-5,VBUS1-2,VNN1",
+    "used_designators": "#PWR1-29,#PWR34,3.3V1,BTN1,C1-6,C10-11,D1-3,GND1,H1-2,J1-5,L1-2,MON1,N1,PWM1,Q1-3,R1-9,S1,SCL1,SDA1,SW1,TP1-9,U1-5,VBUS1-2,VNN1",
     "variants": []
   },
   "sheets": [
