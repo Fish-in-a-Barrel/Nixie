@@ -9,3 +9,4 @@ dist
 queuelogs
 ~*~
 production
+**/*-backups/**
