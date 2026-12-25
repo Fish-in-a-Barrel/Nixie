@@ -250,96 +250,6 @@
 						(type none)
 					)
 				)
-				(pin output line
-					(at 10.16 -17.78 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 10.16 -15.24 180)
-					(length 2.54)
-					(name "TX"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 -10.16 180)
-					(length 2.54)
-					(name "RX"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 -7.62 180)
-					(length 2.54)
-					(name "~{RST}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 10.16 -5.08 180)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin no_connect line
 					(at -10.16 -17.78 0)
 					(length 2.54)
@@ -350,7 +260,7 @@
 							)
 						)
 					)
-					(number "6"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -368,7 +278,7 @@
 							)
 						)
 					)
-					(number "7"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -387,7 +297,7 @@
 							)
 						)
 					)
-					(number "8"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -406,7 +316,7 @@
 							)
 						)
 					)
-					(number "9"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -425,7 +335,7 @@
 							)
 						)
 					)
-					(number "10"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -434,310 +344,10 @@
 					)
 					(alternate "SWO" output line)
 				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_02x05_Top_Bottom"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 1.27 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_02x05_Top_Bottom"
-				(at 1.27 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, double row, 02x05, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_2x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_02x05_Top_Bottom_1_1"
-				(rectangle
-					(start -1.27 6.35)
-					(end 3.81 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 5.207)
-					(end 2.54 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 2.667)
-					(end 2.54 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 0.127)
-					(end 2.54 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -2.413)
-					(end 2.54 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -4.953)
-					(end 2.54 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 5.08 180)
-					(length 3.81)
-					(name "Pin_6"
+				(pin output line
+					(at 10.16 -17.78 180)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -752,10 +362,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 3.81)
-					(name "Pin_7"
+				(pin output line
+					(at 10.16 -15.24 180)
+					(length 2.54)
+					(name "TX"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -770,10 +380,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name "Pin_8"
+				(pin input line
+					(at 10.16 -10.16 180)
+					(length 2.54)
+					(name "RX"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -788,10 +398,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 3.81)
-					(name "Pin_9"
+				(pin input line
+					(at 10.16 -7.62 180)
+					(length 2.54)
+					(name "~{RST}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -806,10 +416,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 7.62 -5.08 180)
-					(length 3.81)
-					(name "Pin_10"
+				(pin output line
+					(at 10.16 -5.08 180)
+					(length 2.54)
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2052,16 +1662,8 @@
 		(uuid "64527e99-cfce-4ff1-a21c-90d529ced96f")
 	)
 	(no_connect
-		(at 63.5 78.74)
-		(uuid "8158e8b4-570d-4596-b21e-7e5ebbd7d926")
-	)
-	(no_connect
 		(at 137.16 127)
 		(uuid "8db49f70-7327-4a17-a817-4c9fe243fc19")
-	)
-	(no_connect
-		(at 63.5 76.2)
-		(uuid "acfa2202-ea4c-4e8f-89bf-a4ce2d5b5f16")
 	)
 	(no_connect
 		(at 134.62 127)
@@ -2167,6 +1769,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 104.14) (xy 80.01 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "986766d9-23d3-497d-8355-71c271c177de")
+	)
+	(wire
+		(pts
 			(xy 110.49 93.98) (xy 119.38 93.98)
 		)
 		(stroke
@@ -2184,6 +1796,16 @@
 			(type default)
 		)
 		(uuid "9fda55d8-2abd-4110-844a-b7e23ad63a91")
+	)
+	(wire
+		(pts
+			(xy 83.82 109.22) (xy 80.01 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1e71113-0fd7-4c98-b051-c35a92e6e8c3")
 	)
 	(wire
 		(pts
@@ -2236,7 +1858,7 @@
 		(uuid "272eed4e-ca14-433d-940c-7b2b946cab6a")
 	)
 	(label "SWO"
-		(at 63.5 86.36 180)
+		(at 59.69 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2246,7 +1868,7 @@
 		(uuid "46836631-c35d-4c9f-8c15-199029a199ce")
 	)
 	(label "SWCLK"
-		(at 63.5 83.82 180)
+		(at 59.69 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2266,7 +1888,7 @@
 		(uuid "70f7c616-a34b-41ac-9e11-403e71197e89")
 	)
 	(label "SWDIO"
-		(at 63.5 81.28 180)
+		(at 59.69 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2296,7 +1918,7 @@
 		(uuid "83f130a2-a7be-4b87-b715-f5600d1821df")
 	)
 	(label "VCP_TX"
-		(at 76.2 78.74 0)
+		(at 83.82 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2316,7 +1938,7 @@
 		(uuid "c7020e39-310d-4711-8f58-37f7b0ffd096")
 	)
 	(label "NRST"
-		(at 76.2 83.82 0)
+		(at 80.01 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2326,7 +1948,7 @@
 		(uuid "d89e93f8-5808-4123-b6ba-73b2afc8e6bc")
 	)
 	(label "VCP_RX"
-		(at 76.2 81.28 0)
+		(at 83.82 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2359,7 +1981,7 @@
 	)
 	(hierarchical_label "VDD"
 		(shape input)
-		(at 76.2 86.36 0)
+		(at 80.01 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2577,7 +2199,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 76.2 90)
+		(at 80.01 111.76 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2588,7 +2210,7 @@
 		(fields_autoplaced yes)
 		(uuid "274f2d36-8605-4411-a3e3-07d3a4ec7384")
 		(property "Reference" "#PWR05"
-			(at 82.55 76.2 0)
+			(at 86.36 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2599,7 +2221,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 76.1999 90)
+			(at 83.82 111.7599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2610,7 +2232,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 76.2 0)
+			(at 80.01 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2621,7 +2243,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 76.2 0)
+			(at 80.01 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2632,7 +2254,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 76.2 0)
+			(at 80.01 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2661,9 +2283,9 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board no)
+		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f275d5e-9e3c-40c2-8726-3c8a32d5250f")
 		(property "Reference" "J5"
@@ -2676,7 +2298,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "SWD"
 			(at 69.85 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -2687,7 +2309,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connectory_PCB_Edge_:AVX-009159010061911"
+		(property "Footprint" "Connectory_PCB_Edge_:AVX-009159010061911 - B"
 			(at 69.85 116.078 0)
 			(hide yes)
 			(show_name no)
@@ -2722,14 +2344,13 @@
 		)
 		(pin "9"
 			(uuid "f0aa8ec2-d130-473b-8caa-e7de41429674")
-			(alternate "SWDCLK")
 		)
 		(pin "8"
 			(uuid "8aafa0ed-9219-4e7a-9668-1355a5a7f630")
-			(alternate "SWDIO")
 		)
 		(pin "3"
 			(uuid "04523ccf-836b-4df6-88a2-dc4397cd39b3")
+			(alternate "SWDIO")
 		)
 		(pin "6"
 			(uuid "de58eddb-0875-4b89-83ac-edfe9cf830f8")
@@ -2739,20 +2360,21 @@
 		)
 		(pin "10"
 			(uuid "15b1c575-f86b-4796-98da-da37fdb0b8cb")
-			(alternate "SWO")
 		)
 		(pin "7"
 			(uuid "96401ae4-77bb-41ed-89a5-1dc76d09b7e5")
-			(alternate "NC")
 		)
 		(pin "5"
 			(uuid "832a1b37-46b2-46ab-a49b-125d74a17bc1")
+			(alternate "SWO")
 		)
 		(pin "4"
 			(uuid "8aa6f75d-4999-4aa2-afd1-04d99d3ff555")
+			(alternate "SWDCLK")
 		)
 		(pin "2"
 			(uuid "c5189335-e364-4d3c-b892-c442c0929525")
+			(alternate "NC")
 		)
 		(instances
 			(project "Nixie Driver Tester"
@@ -3492,110 +3114,6 @@
 			(project "Nixie Driver Tester"
 				(path "/c2082ee6-4c2e-4b3c-b2d7-410eae192cfe/9f01134a-2f79-4022-9c4f-b5d1e4c08c6e"
 					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_02x05_Top_Bottom")
-		(at 68.58 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eaed4c1b-1176-4881-9a53-15cbb030a356")
-		(property "Reference" "J2"
-			(at 69.85 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SWD"
-			(at 69.85 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connectory_PCB_Edge_:AVX-009159010061911"
-			(at 68.58 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, double row, 02x05, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 68.58 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "9"
-			(uuid "81568399-518c-456f-b2db-317f200579d9")
-		)
-		(pin "10"
-			(uuid "b16d0fe6-ec71-43d4-a7af-60c9e46f354b")
-		)
-		(pin "6"
-			(uuid "61d03868-e7af-4b76-94ef-daa1bc57a55d")
-		)
-		(pin "2"
-			(uuid "05c903d1-192a-4b22-b920-6678cd4776a4")
-		)
-		(pin "4"
-			(uuid "d7787a4f-8954-4db2-a2a2-989f3a5bbd4a")
-		)
-		(pin "5"
-			(uuid "f6cd91f2-d0c2-47d7-81e3-824d7c22af94")
-		)
-		(pin "7"
-			(uuid "8baefab8-bab9-40e5-9a2e-c18fa1e881be")
-		)
-		(pin "1"
-			(uuid "39de4b88-37e7-45ef-b100-3cbfba1df33a")
-		)
-		(pin "8"
-			(uuid "8454f000-21b9-4ba2-9a83-0d9431e28fbd")
-		)
-		(pin "3"
-			(uuid "683fdd9b-74cc-4380-80c6-b8561ae673bf")
-		)
-		(instances
-			(project "Nixie Driver Tester"
-				(path "/c2082ee6-4c2e-4b3c-b2d7-410eae192cfe/9f01134a-2f79-4022-9c4f-b5d1e4c08c6e"
-					(reference "J2")
 					(unit 1)
 				)
 			)
